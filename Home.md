@@ -6,7 +6,7 @@ Join me in the journey to building projects with Claude Code using 3 tiers of co
 
 
 ## Installation Instructions:
-please see <a href="https://github.com/RavikanthEragapati/Claude-Code/wiki/0.-Setup">setup</a>
+Please see <a href="https://github.com/RavikanthEragapati/Claude-Code/wiki/0.-Setup">Setup Instructions</a>
 
 ## 3 Tiers
 
