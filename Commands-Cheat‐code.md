@@ -1,3 +1,8 @@
+claude --continue
+
+claude --resume
+
+
 | shortcuts | Description |
 |:-----------:|:-------------|
 |? | to list all shortcuts |
