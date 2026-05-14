@@ -1,4 +1,3 @@
-# Extensibility Features:
 
 * **CLAUDE.md** - The context/memory dump that Claude sees every session.
 * **Skills** - Reusable knowledge and invocable workflows.
