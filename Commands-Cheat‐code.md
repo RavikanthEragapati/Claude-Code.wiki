@@ -1,4 +1,4 @@
-https://code.claude.com/docs/en/cli-reference
+For full list of available commands and flags see ->  https://code.claude.com/docs/en/cli-reference
 
 
 ## Must know commands and flags
@@ -14,17 +14,17 @@ https://code.claude.com/docs/en/cli-reference
 | View total & current session token usage stats|   `/usage` and `/stats`                                  |
 | Summarize and Compact current session context |   `/compact <optional custom summarization instructions>`|
 | View current `claude` config and update       |   `/config`                                              |
-
+| View all commands                             |   `?`                                                    |  
+| Clear input or Interrupt claude               |   `esc + esc` double tap esc                             |
+| switch model                                  |   `/model` and pick from list                            |
+| Switch operating modes <br> Default vs Auto-accept edit vs Plan | Default: Claude asks before editing files or running commands. <br>Auto-accept edits: Claude edits files automatically, asks for terminal commands. <br>Plan mode: Read-only analysis of the project. |
 
 | shortcuts | Description |
 |:-----------:|:-------------|
-|? | to list all shortcuts |
 |! |for shell mode   |                                                                                                                                  
-|/ |for commands      |                                                                                                                                   
 |@ |for file paths     |                                                                                                                                  
 |& |for background      |                                                                                                                                     
 |/btw |for side question |                                                                                                                                      
-|double tap esc | to clear input or interrupt |
 |shift + tab |to auto-accept edits|
 |ctrl + o |for verbose output|
 |ctrl + t |to toggle tasks|
@@ -32,7 +32,9 @@ https://code.claude.com/docs/en/cli-reference
 |ctrl + shift + _ |to undo |
 |ctrl + z |to suspend |
 |ctrl + v |to paste images |
-|alt + p |to switch model ctrl + s to stash prompt ctrl + g to edit in $EDITOR |
+|alt + p |to switch model 
+|ctrl + s | to stash prompt|
+| ctrl + g | to edit in $EDITOR |
 
 
 | command | Description |
