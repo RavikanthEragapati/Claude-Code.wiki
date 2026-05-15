@@ -1,13 +1,16 @@
 https://code.claude.com/docs/en/cli-reference
 
-| Description                         |  Command                               |
-|:------------------------------------|:---------------------------------------|
-| Start claude                        |   `claude`                             |
-| exit claude cli                     |   `/exit` (or) `ctrl+c` <- twice       |
-| Start claude at previous session    |   `claude --continue`                  | 
-| resume one of the previous sessions |   `claude --resume`                    |
-| Debug claude CLI itself             |   `claude --debug` or `claude --verbos`|
-| clear session                       |   `/clear`                             |
+| Description                                   |  Command                                                 |
+|:----------------------------------------------|:---------------------------------------------------------|
+| Start claude                                  |   `claude`                                               |
+| exit claude cli                               |   `/exit` (or) `ctrl+c` <- twice                         |
+| Start claude at previous session              |   `claude --continue`                                    | 
+| Resume one of the previous sessions           |   `claude --resume`                                      |
+| Claude debug mode.                            |   `claude --debug` or `claude --verbose`                 |
+| Clear session                                 |   `/clear`                                               |
+| Current session token usage stats             |   `/usage` and `/stats`                                  |
+| Compact context to avoid maxed out token limit|   `/compact <optional custom summarization instructions>`|
+| View config and update                        |   `/config`                                              |
 
 
 | shortcuts | Description |
