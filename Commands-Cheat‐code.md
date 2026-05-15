@@ -1,9 +1,13 @@
 https://code.claude.com/docs/en/cli-reference
 
-
-claude --continue
-
-claude --resume
+| Description                         |  Command                               |
+|:------------------------------------|:---------------------------------------|
+| Start claude                        |   `claude`                             |
+| exit claude cli                     |   `/exit` (or) `ctrl+c` <- twice       |
+| Start claude at previous session    |   `claude --continue`                  | 
+| resume one of the previous sessions |   `claude --resume`                    |
+| Debug claude CLI itself             |   `claude --debug` or `claude --verbos`|
+| clear session                       |   `/clear`                             |
 
 
 | shortcuts | Description |
