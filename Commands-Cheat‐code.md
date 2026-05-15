@@ -17,7 +17,7 @@ For full list of available commands and flags see ->  https://code.claude.com/do
 | View all commands                             |   `?`                                                    |  
 | Clear input or Interrupt claude               |   `esc + esc` double tap esc                             |
 | switch model                                  |   `/model` and pick from list                            |
-| Switch operating modes <br> Default vs Auto-accept edit vs Plan | Default: Claude asks before editing files or running commands. <br>Auto-accept edits: Claude edits files automatically, asks for terminal commands. <br>Plan mode: Read-only analysis of the project. |
+| Switch operating modes: <br> `Default` vs `Auto-accept edit` vs `Plan` | **Default:** Claude asks before editing files or running commands. <br>**Auto-accept edits:** Claude edits files automatically, asks for terminal commands. <br>**Plan mode:** Read-only analysis of the project.|
 
 | shortcuts | Description |
 |:-----------:|:-------------|
