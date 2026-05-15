@@ -1,16 +1,19 @@
 https://code.claude.com/docs/en/cli-reference
 
+
+## Must know commands and flags
+ 
 | Description                                   |  Command                                                 |
 |:----------------------------------------------|:---------------------------------------------------------|
-| Start claude                                  |   `claude`                                               |
-| exit claude cli                               |   `/exit` (or) `ctrl+c` <- twice                         |
-| Start claude at previous session              |   `claude --continue`                                    | 
-| Resume one of the previous sessions           |   `claude --resume`                                      |
-| Claude debug mode.                            |   `claude --debug` or `claude --verbose`                 |
-| Clear session                                 |   `/clear`                                               |
-| Current session token usage stats             |   `/usage` and `/stats`                                  |
-| Compact context to avoid maxed out token limit|   `/compact <optional custom summarization instructions>`|
-| View config and update                        |   `/config`                                              |
+| Start `claude`                                |   `claude`                                               |
+| Exit `claude`                                 |   `/exit` (or) `ctrl+c` <- twice                         |
+| Start `claude` at previous session            |   `claude --continue`                                    | 
+| Resume `claude` one of the previous sessions  |   `claude --resume`                                      |
+| Start `claude` in debug mode.                 |   `claude --debug` or `claude --verbose`                 |
+| Clear `claude` session                        |   `/clear`                                               |
+| View total & current session token usage stats|   `/usage` and `/stats`                                  |
+| Summarize and Compact current session context |   `/compact <optional custom summarization instructions>`|
+| View current `claude` config and update       |   `/config`                                              |
 
 
 | shortcuts | Description |
