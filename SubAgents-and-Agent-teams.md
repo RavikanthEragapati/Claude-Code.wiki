@@ -1,3 +1,3 @@
-**SubAgents -** breakout into specialized AI subagents in Claude Code for task-specific workflows and improved context management(subagent gets their own context window).
+**SubAgents -** breakout into specialized AI subagents in Claude Code for task-specific workflows and improved context management(subagent gets their own context window). https://code.claude.com/docs/en/sub-agents
 
-**Agent teams -** Coordinate multiple Claude Code instances working together as a team, with shared tasks, inter-agent messaging, and centralized management.
+**Agent teams -** Coordinate multiple Claude Code instances working together as a team, with shared tasks, inter-agent messaging, and centralized management. https://code.claude.com/docs/en/agent-teams
