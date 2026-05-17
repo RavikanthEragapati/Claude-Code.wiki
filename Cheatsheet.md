@@ -1,4 +1,6 @@
-For full list of available commands and flags see ->  https://code.claude.com/docs/en/cli-reference
+For full list of commands and flags are available here ->  https://code.claude.com/docs/en/cli-reference
+
+https://support.claude.com/en/articles/14553413-claude-code-cheatsheet
 
 
 ## Must know commands and flags
