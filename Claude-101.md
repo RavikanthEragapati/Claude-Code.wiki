@@ -1,8 +1,12 @@
+# what is a good prompt? 
+
+Before your next conversation with Claude, consider a few things:
+
 * **Setting the stage:** What is your role and what are your objectives? Is there context about your work that Claude should know about?
 * **Defining the task:** What action do you want Claude to take? Do you want Claude to write, analyze, build, or something else?
 * **Specifying rules:** What's the style or tone you want Claude to use? Are there examples that you can attach to show Claude what you're looking for?
 
-After receiving response:
+#### After receiving response:
 
 * **Ask follow-up questions:** Build on Claude's response by asking for more detail, a different angle, or clarification. For example: "Can you expand on the second point?" or "That's helpful, but can you make it more concise?"
 
@@ -12,6 +16,7 @@ After receiving response:
 
 
 ---
+# 4D Framework for AI Fluency
 
 The 4D Framework for AI Fluency, developed through research collaboration between Professor Rick Dakan (Ringling College of Art and Design) and Professor Joseph Feller (University College Cork), identifies four core competencies that, when combined, can help you make the most of your AI interactions:
 
